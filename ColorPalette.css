@@ -1,0 +1,97 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background: linear-gradient(to top, #ad59e5, #cba2ef);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.paletteContainer{
+    background: white;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 1rem;
+    box-shadow: 0 15px 25px black ;
+    padding: 2rem ;
+}
+.paletteContainer h1{
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+hr{
+    width: 50%;
+    margin-left: 25%;
+    height: 3px;
+    background-color: rgb(171, 69, 234);
+    margin-bottom: 1rem;
+}
+.GenerateBtn{
+    padding: 10px;
+    color: white;
+    background-color: #9d45d8;
+    border-radius: 50px;
+    border: none;
+    margin-bottom: 30px;
+    cursor: pointer;
+    box-shadow: 0 3px 7px black;
+}
+.GenerateBtn:hover{
+    background-color: #8023bf;
+}
+.GenerateBtn:active{
+    transform: translateY(3px);
+}
+.colorsContainer{
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(130px,1fr));
+}
+.indiColor{
+    display: block;
+    height: 140px;
+    overflow: hidden;
+    box-shadow: 0 3px 7px black;
+    border-radius: 15px;
+    width: 100%;
+}
+.indiColor:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+.colorSection{
+    height: 110px;
+    border-radius: 15px 15px 0 0;
+}
+.colorCode{
+    display: flex;
+    height: 30px;
+    font-size: 12px;
+    background-color: rgb(226, 238, 249);
+    border-radius: 0 0 15px 15px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7px;
+}
+.colorCodeSpan{
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.copyBtn{
+    cursor: pointer;
+}
+.copyBtn:active{
+    transform: translateY(-2px);
+}
+@media(max-width : 760px){
+    .colorsContainer{
+        grid-template-columns: repeat(auto-fit, minmax(100px,1fr));
+    }
+}
